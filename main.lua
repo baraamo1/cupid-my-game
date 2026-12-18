@@ -4,6 +4,7 @@ function love.load()
   love.graphics.setBackgroundColor(0,0.8,0.5)
 end
 
-function Controls.draw()
-  
+function love.draw()
+  controls.draw()
+  player.draw()
 end
